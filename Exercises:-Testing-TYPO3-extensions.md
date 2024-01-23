@@ -8,5 +8,5 @@
 
 1. Add a bool `Tea.featured` to the model.
 2. Add it to the SQL, TCA, locallang and check in the repository that the property gets read from the DB.
-3. Add `TeaRepository::findFeatured` that only finds features teas.
+3. Add `TeaRepository::findFeatured` that only finds featured teas.
 4. Add a plugin and controller method for featured teas.
